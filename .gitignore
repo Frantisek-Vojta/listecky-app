@@ -3,6 +3,10 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
 
+# Modified 2026-12-08: local SDK and published application.
+/.tools/
+/publish/
+
 # User-specific files
 *.rsuser
 *.suo
