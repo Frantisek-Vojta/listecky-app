@@ -1,4 +1,5 @@
-﻿<Window x:Class="PinnyNotes.WpfUi.Views.NoteWindow"
+﻿<!-- Modified 2026-12-08: Czech note menu. -->
+<Window x:Class="PinnyNotes.WpfUi.Views.NoteWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -87,14 +88,14 @@
             <!-- Context Menu -->
             <titleBar:TitleBarPanel.ContextMenu>
                 <ContextMenu Name="TitleBarContextMenu">
-                    <MenuItem Header="Save" Click="SaveMenuItem_Click" />
-                    <MenuItem Header="Reset size" Click="ResetMenuItem_Click" />
+                    <MenuItem Header="Uložit" Click="SaveMenuItem_Click" />
+                    <MenuItem Header="Obnovit velikost" Click="ResetMenuItem_Click" />
                     <MenuItem Header="{Binding PlacementTarget.DataContext.SetReminderMenuHeader, RelativeSource={RelativeSource AncestorType=ContextMenu}}" Click="SetReminderMenuItem_Click" />
                     <Separator />
-                    <MenuItem x:Name="NoteColourMenuItem" Header="Colour" />
+                    <MenuItem x:Name="NoteColourMenuItem" Header="Barva" />
                     <Separator />
-                    <MenuItem Header="Management" Click="ManagementMenuItem_Click" />
-                    <MenuItem Header="Settings" Click="SettingsMenuItem_Click" />
+                    <MenuItem Header="Správa lístečků" Click="ManagementMenuItem_Click" />
+                    <MenuItem Header="Nastavení" Click="SettingsMenuItem_Click" />
                 </ContextMenu>
             </titleBar:TitleBarPanel.ContextMenu>
 

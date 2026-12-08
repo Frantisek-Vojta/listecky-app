@@ -59,8 +59,9 @@ public class NoteViewModel
 
     public NoteModel Note { get; set; } = null!;
 
+    // Modified 2026-12-08: Czech note menu.
     public string SetReminderMenuHeader
-        => (Note.ReminderTrigger is null) ? "Set reminder" : "Update reminder";
+        => (Note.ReminderTrigger is null) ? "Nastavit připomenutí" : "Upravit připomenutí";
 
     public async Task Initialize(int? noteId = null, NoteModel? parent = null, nint? managementWindowHandle = null)
     {

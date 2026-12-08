@@ -6,7 +6,7 @@ internal class CloseButton : BaseTitleBarButton
 {
     public CloseButton() : base()
     {
-        ToolTip = "Close";
+        ToolTip = "Zavřít"; // Modified 2026-12-08: Czech tooltip.
         IconData = Geometry.Parse("M 3,3 L 17,17 M 3,17 L 17,3");
     }
 }
