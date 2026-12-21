@@ -7,5 +7,15 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>Lístky</AssemblyName>
     <RootNamespace>ListeckyApp</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultPageItems>false</EnableDefaultPageItems>
+    <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
   </PropertyGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml" />
+    <Page Include="MainWindow.xaml" />
+    <Compile Include="App.xaml.cs" />
+    <Compile Include="MainWindow.xaml.cs" />
+    <Compile Include="Note.cs" />
+  </ItemGroup>
 </Project>
