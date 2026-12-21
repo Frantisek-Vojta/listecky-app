@@ -4,11 +4,14 @@ Jednoduchá desktopová aplikace ve WPF pro barevné poznámkové lístky.
 
 ## Spuštění
 
-Vyžaduje Windows a .NET 10 SDK.
+Aplikace vyžaduje Windows a .NET 10 SDK. Po naklonování repozitáře otevři PowerShell v jeho kořenové složce a spusť:
 
 ```powershell
-dotnet run --project .\ListeckyApp.csproj
+cd .\ListeckyApp
+dotnet run
 ```
+
+Nebo otevři `ListeckyApp.csproj` ve Visual Studiu a stiskni **F5**.
 
 Poznámky se ukládají do `%LOCALAPPDATA%\ListeckyApp\notes.json`.
 
